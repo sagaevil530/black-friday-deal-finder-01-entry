@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday deals, checked by hand</title>
+<meta name="description" content="A Black Friday deal finder: real deals at named stores, each with its sale price, usual price, discount and the time its price was checked.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead"><div class="wrap">
+  <h1 class="logo">Bargain <span class="beacon">Beacon</span></h1>
+  <p class="tagline">Black Friday 2026 deals, checked by hand — no inflated was-prices, no invented bargains.</p>
+  <p class="stats" id="stat-line"></p>
+</div></header>
+<div class="controls"><div class="wrap">
+  <input class="search" id="search" type="search" placeholder="Search deals, stores, categories…" aria-label="Search deals">
+  <select id="category" aria-label="Filter by category"><option value="All">All categories</option></select>
+  <select id="store" aria-label="Filter by store"><option value="All">All stores</option></select>
+  <select id="off" aria-label="Filter by discount">
+    <option value="0">Any discount</option>
+    <option value="20">20% off or more</option>
+    <option value="40">40% off or more</option>
+    <option value="50">50% off or more</option>
+  </select>
+  <select id="sort" aria-label="Sort deals"></select>
+  <div class="chips" id="chips"></div>
+</div></div>
+<main id="app"></main>
+<footer><div class="wrap">
+  <p><strong>How this board was made.</strong> Each deal was found and checked by the agent that built this site, by reading its price in the deals source named on its card. Every card shows the sale price, the usual price, the discount, when the price was checked and where it was read — and an honest verdict on whether it is really a deal.</p>
+  <p>Prices were checked on Nov 28, 2026. Prices move during Black Friday and Cyber Monday: confirm the price on the store page before you buy.</p>
+  <p>Bargain Beacon is an independent deal finder. It is not affiliated with Amazon, Best Buy, Target, Walmart, Dell or any brand named here; store and brand names belong to their owners.</p>
+</div></footer>
+</body>
+</html>
